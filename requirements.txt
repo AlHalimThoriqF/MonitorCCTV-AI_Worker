@@ -1,0 +1,8 @@
+opencv-python
+insightface
+numpy
+requests
+python-dotenv
+onnxruntime
+fastapi
+uvicorn

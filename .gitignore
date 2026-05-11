@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Data / Models
+*.onnx
+models/
+faces/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
